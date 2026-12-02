@@ -71,3 +71,14 @@ python simulation_partially_incoherent_picoseconds.py
 The fastest simulations are the femtoseconds, you can complete them in two minutes.
 
 For the microseconds simulations, you need to run the simulation at least with 10000 samples and averaging them to get a denoised image. This task could take several hours on a personal computer. The smartest approach is taking a sample each time interval equal to the coherence time of the source: λ * λ / (c * Δλ). This is because it is the minimum time to make the electric field change considerably.
+
+
+These simulations were made for illustration purposes. For a fast method to simulate incoherent/partially coherent light consult the following repository:
+
+[Efficient convolution-based nonparaxial propagation of partially coherent light from extended incoherent sources
+](https://github.com/rafael-fuente/fast-incoherent-light-propagation)
+
+Specifically, the following notebook from the above repository enables fast simulation of the double-slit experiment with incoherent light sources:
+
+[Double-slit diffraction with a spatially incoherent source
+](https://github.com/rafael-fuente/fast-incoherent-light-propagation/blob/main/Double-slit%20diffraction%20with%20a%20spatially%20incoherent%20source.ipynb)

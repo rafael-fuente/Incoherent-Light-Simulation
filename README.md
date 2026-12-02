@@ -51,6 +51,12 @@ python simulation_microseconds.py
 [![animation](/images/microseconds_sim.gif)](/simulation_microseconds.py)
 
 
-The double slit experiment finite-difference time-domain (FDTD) simulations reproduce the results of the Van-Cittert-Zernike theorem, showing how the interferometric visibility of the fringes varies due to the different parameters of the simulation.
+The double slit experiment finite-difference time-domain (FDTD) simulations reproduce the results of the Van-Cittert-Zernike theorem, showing how the interferometric visibility of the fringes varies due to the different parameters of the simulation:
 
 [Simulations of the double slit experiment with incoherent and coherent light.](/double_slit_simulations)
+
+
+These simulations were made for illustration purposes. For a fast method to simulate incoherent/partially coherent light consult the following repository:
+
+[Efficient convolution-based nonparaxial propagation of partially coherent light from extended incoherent sources
+](https://github.com/rafael-fuente/fast-incoherent-light-propagation)
